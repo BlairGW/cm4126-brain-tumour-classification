@@ -1,0 +1,10 @@
+# Python 3.14. For GPU support, install torch/torchvision from https://pytorch.org for your CUDA version.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+pandas==2.3.3
+opencv-python==5.1.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0
+ipykernel
